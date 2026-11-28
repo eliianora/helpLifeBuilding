@@ -136,7 +136,7 @@ function AuthPage() {
       const { error } = await supabase.auth.signInWithOAuth({
         provider: "google",
         options: {
-          redirectTo: "https://helplifebuilding.onrender.com/auth/callback/",
+          redirectTo: authRedirectTo(),
           queryParams: { prompt: "select_account" },
         },
       });

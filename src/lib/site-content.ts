@@ -11,7 +11,7 @@ export const SERVICES = [
     titre: "Coaching parental & bien-être",
     description:
       "Un accompagnement individuel pour l'éducation parentale, le bien-être mental et émotionnel et le leadership personnel.",
-    prix: 45000,
+    prix: 35220,
     unite: "séance",
     color: "from-primary to-brand-strong",
     populaire: false,

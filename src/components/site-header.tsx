@@ -20,7 +20,7 @@ const MAIN_NAV = [
   { label: "Ebooks", to: "/ebooks" as const },
   { label: "Services", to: "/portfolio" as const },
   // { label: "Services", to: "/services" as const },
-  { label: "Rendez-vous", to: "/rdv" as const },
+  { label: "Rendez-vous", to: "https://calendly.com/h-lifebuilding/30min" as const },
   { label: "Communauté", to: "/communaute" as const },
 ];
 
@@ -53,7 +53,7 @@ export function SiteHeader() {
           {MAIN_NAV.map((item) => (
             <Link
               key={item.label}
-              to={item.to}
+              to={item.to as any}
               activeOptions={{ exact: item.to === "/" }}
               activeProps={{ className: "text-primary" }}
               inactiveProps={{ className: "text-foreground hover:text-primary" }}
@@ -132,7 +132,7 @@ export function SiteHeader() {
             {NAV.map((item) => (
               <Link
                 key={item.label}
-                to={item.to}
+                to={item.to as any}
                 onClick={() => setOpen(false)}
                 activeOptions={{ exact: item.to === "/" }}
                 activeProps={{ className: "text-primary" }}
